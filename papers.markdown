@@ -16,11 +16,15 @@ permalink: /papers/
 * "Crystalyse: a multi-tool agent for materials design" [arXiv (2025)](https://arxiv.org/abs/2512.00977)
 * "Polarization domain mapping from 4D-STEM using deep learning" [arXiv (2025)](https://arxiv.org/abs/2510.00693)
 * "Unifying design for homogeneous and heterogeneous catalysis via d-band center alignment" [ChemRxiv (2025)](https://chemrxiv.org/engage/chemrxiv/article-details/68de96f05dd091524f8b36f0)
+* "Substitution-based analysis of structural novelty for generative models of materials" [arXiv (2026)](https://arxiv.org/abs/2606.23166)
 * "Chemical filters for ultra-high-throughput materials screening and generation" [arXiv (2026)](https://arxiv.org/abs/2607.17910)
+* "Thermal history controls the optoelectronic response of lead halide perovskites through structure and dynamics" [arXiv (2026)](https://arxiv.org/abs/2609.03211)
 * "Learning the chronology of materials discovery for synthesizability prediction" [arXiv (2026)](https://arxiv.org/abs/2610.36193)
 * "Quantitatively probing the tilt angle failures in 4D-STEM polarisation analysis" [arXiv (2026)](https://arxiv.org/abs/2611.06274)
+* "Heat transport mechanisms in MOF-5" [arXiv (2026)](https://arxiv.org/abs/2611.08024)
 
 # 2026
+0. "Multifidelity machine learning interatomic potentials for charged point defects" [PRX Energy (2026)](https://journals.aps.org/prxenergy/abstract/10.1103/tzwd-cl3y)
 0. "SMACT v4: enhanced screening and prediction tools for computational materials design" [Journal of Open Source Software (2026)](https://joss.theoj.org/papers/10.21105/joss.11015)
 0. "Antimony sulfide photovoltaics with high open-circuit voltage not limited by self-trapped excitons" [Nature Communications (2026)](https://www.nature.com/articles/s41467-026-76845-1)
 0. "Kinetically arrested twin-domain state in formamidinium lead iodide" [Journal of the American Chemical Society (2026)](https://doi.org/10.1021/jacs.6c09938)
@@ -35,6 +39,7 @@ permalink: /papers/
 0. "Controlling electrode–electrolyte interactions to enhance capacitance" [Journal of the American Chemical Society (2026)](https://pubs.acs.org/doi/10.1021/jacs.5c20988)
 0. "Data-driven exploration of AB<sub>2</sub>X<sub>4</sub> (X = O, S, Se, Te) spinel chemical space" [Digital Discovery (2026)](https://pubs.rsc.org/en/content/articlelanding/2026/dd/d6dd00064a)
 0. "Multimodal operando characterization of iridium oxide-electrolyte interface for alkaline water oxidation" [ACS Applied Materials & Interfaces (2026)](https://pubs.acs.org/doi/10.1021/acsami.5c22249)
+0. "MADE: benchmark environments for closed-loop materials discovery" [International Conference on Machine Learning (2026)](https://proceedings.mlr.press/v306/malik26a.html)
 0. "Key role of oxidising species driving water oxidation revealed by time resolved optical and X-ray spectroscopies" [Nature Materials (2026)](https://www.nature.com/articles/s41563-026-02514-9)
 0. "Guidelines for robust and reproducible point defect simulations in crystals" [Nature Reviews Materials (2026)](https://www.nature.com/articles/s41578-025-00879-y)
 0. "A hierarchical shell locks and stabilizes perovskite nanocrystals with near-unity quantum yield" [Science (2026)](https://www.science.org/doi/10.1126/science.ady1370)
