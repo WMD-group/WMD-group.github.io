@@ -14,12 +14,13 @@ permalink: /papers/
 # Preprints
 * "Constant potential electrochemistry with multiscale quantum mechanical / machine learning simulations" [ChemRxiv (2025)](https://chemrxiv.org/engage/chemrxiv/article-details/68ff0d283e6156d3be3e71df)
 * "Crystalyse: a multi-tool agent for materials design" [arXiv (2025)](https://arxiv.org/abs/2512.00977)
-* "Polarization domain mapping from 4D-STEM using deep learning" [arXiv (2025)](https://arxiv.org/abs/2510.00693)
 * "Unifying design for homogeneous and heterogeneous catalysis via d-band center alignment" [ChemRxiv (2025)](https://chemrxiv.org/engage/chemrxiv/article-details/68de96f05dd091524f8b36f0)
 * "Chemical filters for ultra-high-throughput materials screening and generation" [arXiv (2026)](https://arxiv.org/abs/2607.17910)
 * "Learning the chronology of materials discovery for synthesizability prediction" [arXiv (2026)](https://arxiv.org/abs/2610.36193)
 
 # 2026
+0. "Polarization mapping from 4D-STEM using deep learning" [Physical Review Materials (2026)](https://doi.org/10.1103/bpxy-96tn)
+0. "Substitution-based analysis of structural novelty for generative models of materials" [npj Computational Materials (2026)](https://www.nature.com/articles/s41524-026-02417-y)
 0. "SMACT v4: enhanced screening and prediction tools for computational materials design" [Journal of Open Source Software (2026)](https://joss.theoj.org/papers/10.21105/joss.11015)
 0. "Antimony sulfide photovoltaics with high open-circuit voltage not limited by self-trapped excitons" [Nature Communications (2026)](https://www.nature.com/articles/s41467-026-76845-1)
 0. "Kinetically arrested twin-domain state in formamidinium lead iodide" [Journal of the American Chemical Society (2026)](https://doi.org/10.1021/jacs.6c09938)
