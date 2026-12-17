@@ -12,7 +12,6 @@ permalink: /team/
 
 # Senior Researchers
 - [Ashna Jose](https://scholar.google.co.in/citations?user=L8eOeksAAAAJ&hl=en)
-- [Tianshu Li (李天姝)](https://scholar.google.com/citations?user=GoyX3XcAAAAJ&hl=en)
 - [Tingwei Li (李廷炜)](https://scholar.google.com.hk/citations?user=OnC9vtgAAAAJ&hl=en)
 - [Zhenzhu Li (李珍珠)](https://scholar.google.com/citations?user=zO1h0pQAAAAJ&hl=en)
 - [Junkil Park (박준길)](https://scholar.google.com/citations?user=rVGLAYIAAAAJ&hl=ko)
@@ -26,9 +25,6 @@ permalink: /team/
 - [Amy (Zhengyu) Liu (刘政宇)](https://www.imperial.ac.uk/materials)
 - [Kinga Mastej](https://scholar.google.com/citations?user=rHJeSVIAAAAJ&hl=pl)
 - [Masahiro Negishi (根岸優大)](https://scholar.google.co.uk/citations?user=MJpzQkwAAAAJ&hl=en&oi=ao)
-
-# Visiting Researchers
-- [Ryoma Yamamoto (山本竜馬)](https://www.cms-mi.msl.titech.ac.jp/members)
 
 # _Alumni:_ MPhil & PhD Graduates
 - [Lee A. Burton](https://scholar.google.co.uk/citations?user=fEp-jzkAAAAJ&hl=en)
@@ -84,3 +80,4 @@ permalink: /team/
 - [Hyunsoo Park (박현수)](https://scholar.google.com/citations?user=J7392DIAAAAJ&hl=en)
 - [Lucas Garcia Verga](https://scholar.google.com/citations?user=5CUzMH4AAAAJ&hl=en)
 - [Lars Schaaf](https://scholar.google.com/citations?hl=en&user=Z18-6_YAAAAJ)
+- [Tianshu Li (李天姝)](https://scholar.google.com/citations?user=GoyX3XcAAAAJ&hl=en)
